@@ -36,13 +36,13 @@ A modular collection of **PowerShell and Batch scripts** organized for rapid loc
 ## 🏅 Certification
 
 **Microsoft 365 Certified: Endpoint Administrator Associate**
+
 Passed exam MD-102 in December 2026
 
 [✅ Verify this certification](https://learn.microsoft.com/api/credentials/share/en-us/MohammedAsifSardarShaikh/2DB2B67CAAF5C1A8?sharingId=45BD478F8277FE4C)
 
 ![MD-102 certificate](Assets/md-102-certificate.png)
 
----
 
 ---
 
